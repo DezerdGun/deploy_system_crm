@@ -6,6 +6,9 @@ import Inventory2Icon from '@mui/icons-material/Inventory2';
 import WarehouseIcon from '@mui/icons-material/Warehouse';
 import NewspaperIcon from '@mui/icons-material/Newspaper';
 import ContactsIcon from '@mui/icons-material/Contacts';
+import CategoryIcon from '@mui/icons-material/Category';
+import LocalShippingIcon from '@mui/icons-material/LocalShipping';
+import LocalPhoneIcon from '@mui/icons-material/LocalPhone';
 import { Outlet, useNavigate } from 'react-router';
 import { ReactRouterAppProvider } from '@toolpad/core/react-router';
 import { createTheme } from '@mui/material/styles';
@@ -38,6 +41,21 @@ const NAVIGATION: Navigation = [
     segment: 'inventory',
     title: 'Inventory',
     icon: <WarehouseIcon />,
+  },
+  {
+    segment: 'categories',
+    title: 'Categories',
+    icon: <CategoryIcon />,
+  },
+  {
+    segment: 'shipments',
+    title: 'Shipments',
+    icon: <LocalShippingIcon />,
+  },
+  {
+    segment: 'carriers',
+    title: 'Carriers',
+    icon: <LocalPhoneIcon />,
   },
 
   // {

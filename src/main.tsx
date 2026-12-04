@@ -133,6 +133,30 @@ function createRouter() {
                 })),
             },
             {
+              path: 'categories',
+              lazy: () =>
+                import('./pages/CategoriesView').then((mod) => ({
+                  Component: mod.default,
+                  loader: mod.categoriesLoader,
+                })),
+            },
+            {
+              path: 'shipments',
+              lazy: () =>
+                import('./pages/ShipmentsView').then((mod) => ({
+                  Component: mod.default,
+                  loader: mod.shipmentsLoader,
+                })),
+            },
+            {
+              path: 'carriers',
+              lazy: () =>
+                import('./pages/CarriersView').then((mod) => ({
+                  Component: mod.default,
+                  loader: mod.carriersLoader,
+                })),
+            },
+            {
               path: '*',
               Component: NotFoundView
             }
